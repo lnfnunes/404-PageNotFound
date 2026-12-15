@@ -136,6 +136,7 @@
 - [Vérios](https://verios.com.br/404)
 - [Viadeo](https://fr.viadeo.com/404)
 - [Walk with You](http://www.walkwithyou.me/404)
+- [WhatsRipeNow](https://whatsripenow.com/404)
 - [WillianJusten](https://willianjusten.com.br/404) (change on each refresh)
 - [Wufoo](https://www.wufoo.com/404/)
 - [Yasio](https://yasio.pl/404/)
